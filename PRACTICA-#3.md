@@ -131,6 +131,7 @@ De la selección de usuario anterior, realizaremos una copia del archivo .csv. P
 ![image](https://github.com/user-attachments/assets/db412540-8f87-403e-b55c-e95bfe451d80)
 
  **Comprobación con EXCEL:**
+
 Transferimos los nuevos archivos .csv a Windows usando el mismo software: MobaXterm.
 Ejecutamos los archivos ya presentes en Windows.
 Luego seguiremos los siguientes pasos :
