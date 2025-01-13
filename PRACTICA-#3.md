@@ -159,7 +159,7 @@ Y el usuario se especifica en la parte inferior.
 
 **Conclusiones**
 
-En conclusión, la práctica integra el uso de bash y herramientas avanzadas como AWK para abordar tareas clave de administración de sistemas, como la gestión de usuarios, grupos y terminales, validando su existencia mediante un menú interactivo. Además, fomenta el procesamiento eficiente de datos mediante el filtrado y análisis de registros, la creación de archivos CSV y la transferencia de archivos a otros entornos utilizando SCP u opciones similares. Esta actividad fortalece habilidades prácticas en automatización, manipulación de datos y administración de sistemas, proporcionando una base sólida para resolver problemas del mundo real en entornos operativos.
+En conclusión, la práctica integra el uso de bash y herramientas avanzadas como AWK para abordar tareas clave de administración de sistemas, como la gestión de usuarios, grupos y terminales, validando su existencia mediante un menú interactivo. Además, fomenta el procesamiento eficiente de datos mediante el filtrado y análisis de registros, la creación de archivos CSV y la transferencia de archivos a otros entornos utilizando SCP u opciones similares. Esta actividad fortalece habilidades prácticas en automatización, manipulación de datos y administración de sistemas, proporcionando una base sólida para resolver problemas del mundo real en entornos reales.
 
 **Recomendaciones**
 
