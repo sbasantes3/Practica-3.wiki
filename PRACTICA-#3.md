@@ -73,7 +73,9 @@ Para continuar, ejecutamos el script:
 Para transferir el archivo CSV generado fuera del servidor tenemos dos opciones usar protocolo SCP o MobaXterm.
 
 **Por MobaXterm:**
+
 Maquina Local:
+
 * Conectar con el servidor, ingresamos la IP, Usuario y el Puerto.
 * Localizamos el archivo y se hace la transferencia.
 
@@ -115,7 +117,7 @@ Ejecutamos con:
 
 ![image](https://github.com/user-attachments/assets/3a91c02e-dd2a-4dfc-aa35-3c4aad96e792)
 
-De la selección de usuario anterior, realizaremos una copia del archivo .csv. Principal, usando awk para obtener los siguientes datos en un nuevo archivo .csv:
+De la selección de usuario anterior, realizaremos una copia del archivo csv. Principal, usando awk para obtener los siguientes datos en un nuevo archivo .csv:
 * Nombre del evento
 * Tiempo(fecha y hora)
 
