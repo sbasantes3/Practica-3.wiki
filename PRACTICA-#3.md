@@ -95,7 +95,8 @@ Confirmamos la transferencia:
 **Creación de un script, ingresando el nombre obtendremos:**
 * Nombre del evento
 * Tiempo - (fecha y hora)
-Crearemos un archivo:  nano busqueda_USUARIO.sh
+Crearemos un archivo:  
+**nano busqueda_USUARIO.sh**
 
 **awk -F ',' -v user="$user" ' ~ user {OFS=" - "; gsub(/"/, "", ); print , }' ~/logs_2025.csv | sort | uniq | sed 's/"//g'**
 
@@ -116,7 +117,8 @@ Ejecutamos con:
 
 De la selección de usuario anterior, realizaremos una copia del archivo .csv. Principal, usando awk para obtener los siguientes datos en un nuevo archivo .csv:
 * Nombre del evento
-* Tiempo - (fecha y hora)
+* Tiempo(fecha y hora)
+
 **awk -F ',' ' ~ /ERICK SEBASTIAN UYAGUARI CHUYA/ {gsub(/"/, ""); print  " ; "}' logs_2025.csv > ERICK_SEBASTIAN_UYAGUARI_CHUYA_10_01_2025.csv**
 
 **awk -F ',' ' ~ /STEPHANY PAOLA BASANTES CHUISACA/ {gsub(/"/, ""); print  " ; "}' logs_2025.csv > STEPHANY_PAOLA_BASANTES_CHUISACA_10_01_2025.csv**
@@ -131,21 +133,40 @@ De la selección de usuario anterior, realizaremos una copia del archivo .csv. P
  **Comprobación con EXCEL:**
 Transferimos los nuevos archivos .csv a Windows usando el mismo software: MobaXterm.
 Ejecutamos los archivos ya presentes en Windows.
+Luego seguiremos los siguientes pasos :
+Datos → De texto/CSV → Seleccionamos el archivo del usuario “USUARIO.csv.”
 
+![image](https://github.com/user-attachments/assets/8f30f2f2-7bd5-4c6d-a2a6-8606db428920)
 
+**Después, seleccionaremos el delimitador: “PUNTO Y COMA”**
 
+![image](https://github.com/user-attachments/assets/a3084efc-05c9-4ef1-a34b-94ffb28b95ea)
 
+Le daremos en cargar, y obtendremos este resultado.
+* Nombre de evento
+* Fecha y hora
+Y el usuario se especifica en la parte inferior.
+* Usuario : Erick Sebastian Uyaguari Chuya.
 
+![image](https://github.com/user-attachments/assets/64df8611-2db0-42d7-801c-c89890a2a55d)
 
+* Usuario : Stephany Paola Basantes Chuisaca.
 
+![image](https://github.com/user-attachments/assets/99e9c041-fccb-435c-a055-9b4b3f77af98)
 
+**Conclusiones**
 
-Script 1:
-El comando a continuación utilizado awk de acuerdo a su documentación [1]:
+En conclusión, la práctica integra el uso de bash y herramientas avanzadas como AWK para abordar tareas clave de administración de sistemas, como la gestión de usuarios, grupos y terminales, validando su existencia mediante un menú interactivo. Además, fomenta el procesamiento eficiente de datos mediante el filtrado y análisis de registros, la creación de archivos CSV y la transferencia de archivos a otros entornos utilizando SCP u opciones similares. Esta actividad fortalece habilidades prácticas en automatización, manipulación de datos y administración de sistemas, proporcionando una base sólida para resolver problemas del mundo real en entornos operativos.
 
-awk -F',' '{print $9}' Descargas/logs.csv | sort | uniq # Este es un comentario
+**Recomendaciones**
 
-Script 2
-Conclusiones
-Recomendaciones
-Referencias
+Se recomienda organizar el script en funciones para facilitar su mantenimiento, implementar validaciones sólidas para usuarios y grupos, y aprovechar AWK para filtrar registros y generar archivos CSV compatibles con Excel. Es crucial realizar pruebas exhaustivas, documentar el código, proteger datos sensibles mediante permisos adecuados y manejar errores en la transferencia de archivos. Además, el menú debe ser intuitivo, con opciones claras para navegar o salir.
+
+**Referencias**
+
+* De Oriol, V. T. L. E. (2022, 14 octubre). Scripting en Linux (IV): Bash. Como Crear y Ejecutar tu Primer Script. ComputerNewAge. https://computernewage.com/2019/01/13/scripting-linux-bash-crear-ejecutar-script/#:~:text=Para%20crear%20un%20script%20en,Un%20editor%20de%20texto%20gr%C3%A1fico.
+
+* Transferir archivos con SCP por SSH. (s. f.). DesarrolloWeb.com. https://desarrolloweb.com/articulos/transferir-archivos-scp-ssh.html
+
+* López, P. (2020, 28 junio). ¿Qué es un archivo CSV y para qué sirve? GEEKNETIC. https://www.geeknetic.es/Archivo-CSV/que-es-y-para-que-sirve
+
