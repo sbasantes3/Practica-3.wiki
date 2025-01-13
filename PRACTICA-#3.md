@@ -1,8 +1,8 @@
 # **Practica #3**
 
 **Integrantes:**
-* Erick Uyaguari(erick.uyaguari@ucuenca.edu.ec)
-* Stephany Basantes(stephany.basantes@ucuenca.edu.ec)
+* Erick Uyaguari (erick.uyaguari@ucuenca.edu.ec)
+* Stephany Basantes (stephany.basantes@ucuenca.edu.ec)
 
 **Resumen**
 
